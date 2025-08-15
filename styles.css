@@ -1,0 +1,348 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+:root {
+  /* ### Primary */
+  --Green_400: hsl(172, 67%, 45%);
+
+  /* ### Neutral */
+  --Green_900: hsl(183, 100%, 15%);
+  --Grey_500: hsl(186, 14%, 43%);
+  --Grey_400: hsl(184, 14%, 56%);
+  --Grey_200: hsl(185, 41%, 84%);
+  --Grey_50: hsl(203, 29%, 95%);
+  --White: hsl(0, 100%, 100%);
+
+  --ligh-Green-400: hsl(from var(--Green_400) h s calc(l + 30));
+  --dark-Green-900: hsl(from var(--Green_900) h s calc(l + 10));
+  --error-color: hsl(0, 52%, 56%);
+
+  /* font weight */
+  --font-700: 700;
+}
+
+/* RESET */
+
+/* Box sizing rules */
+/* Prevent font size inflation */
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+  text-size-adjust: none;
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+}
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Remove default margins */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+* {
+  margin: 0;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1,
+h2,
+h3,
+h4,
+button,
+input,
+label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1,
+h2,
+h3,
+h4 {
+  overflow-wrap: break-word;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Smooth scroll */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+button {
+  cursor: pointer;
+}
+
+body {
+  font-family: "Space Mono", sans-serif;
+  font-size: clamp(2rem, 6.4vw, 2.4rem);
+  font-weight: 700;
+  display: flex;
+  align-items: flex-start;
+  background-color: var(--Grey_200);
+}
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.heading {
+  color: var(--Grey_500);
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 1em;
+  letter-spacing: 0.8rem;
+  padding-block: clamp(2.5rem, 8vw, 3rem);
+  line-height: 1.4;
+}
+.tip-card-container {
+  width: clamp(25rem, 100%, 40rem);
+  background-color: var(--White);
+  padding: 3.5rem;
+  border-radius: 2rem 2rem 0 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.button-font {
+  font-size: clamp(2rem, 6.93vw, 2.6rem);
+  line-height: 1.6;
+}
+
+.bill-span,
+.select-span,
+.people-span {
+  display: block;
+  padding-block-end: 0.8rem;
+  color: var(--Grey_500);
+  font-size: 0.65em;
+}
+.people-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.zero {
+  color: var(--error-color);
+}
+.bill-input,
+.people-input {
+  display: block;
+  width: 100%;
+  text-align: right;
+  color: var(--Green_900);
+  background-color: var(--Grey_50);
+  border-radius: 0.5rem;
+  border: none;
+}
+.icon-input-container {
+  position: relative;
+}
+.dollar-image,
+.person-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 1.5rem;
+}
+.buttons-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1.2rem, 4vw, 1.5rem);
+}
+.tip-button {
+  border: none;
+  line-height: 2;
+  border-radius: 0.5rem;
+  background-color: var(--Green_900);
+  color: var(--White);
+  font-size: 1em;
+}
+
+.custom {
+  width: 100%;
+  font-size: 1em;
+  line-height: 2;
+  text-align: right;
+  border: none;
+  background-color: var(--Grey_50);
+  border-radius: 0.5rem;
+}
+.custom::placeholder {
+  color: var(--Grey_500);
+}
+
+.right {
+  background-color: var(--Green_900);
+  padding: clamp(1.5rem, 5.33vw, 3.2rem);
+  border-radius: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.Calc-amount {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.2rem, 4vw, 2rem);
+  width: 100%;
+  padding-block: 1.5rem;
+}
+.tip-calc,
+.total {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.calc div {
+  display: flex;
+  flex-direction: column;
+}
+.calc div p {
+  color: var(--Grey_50);
+  font-size: 0.7em;
+}
+.calc div span {
+  font-size: 0.54em;
+  color: var(--Grey_400);
+}
+.calc > p {
+  font-size: 1.5em;
+  color: var(--Green_400);
+}
+
+.reset {
+  width: 100%;
+  border: none;
+  border-radius: 0.5rem;
+  line-height: 2;
+  text-transform: uppercase;
+  color: var(--Green_900);
+  font-size: 0.85em;
+  cursor: not-allowed;
+}
+.Dark-Green-900 {
+  background-color: var(--dark-Green-900);
+}
+.Green-400 {
+  background-color: var(--Green_400);
+}
+
+.tip-button-hover:hover {
+  background-color: var(--ligh-Green-400);
+  color: var(--Green_900);
+}
+.tip-button:focus-visible {
+  outline: 2px solid var(--Green_900);
+  outline-offset: 2px;
+}
+.reset:focus-visible {
+  outline-color: var(--White);
+}
+input {
+  outline: none;
+}
+.input-hover:hover {
+  outline: 0.2rem solid var(--Green_400);
+}
+.input-focus:focus {
+  outline: 0.2rem solid var(--Green_400);
+}
+.input-error {
+  outline: 0.2rem solid var(--error-color);
+}
+
+@media screen and (min-width: 50em) {
+  body {
+    align-items: center;
+  }
+  .heading {
+    padding: 0;
+    padding-block-end: 5rem;
+  }
+  .tip-card-container {
+    grid-template-columns: repeat(2, 1fr);
+    width: clamp(35rem, 100%, 90rem);
+    border-radius: 2rem;
+  }
+  .buttons-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(1.2rem, 4vw, 1.5rem);
+  }
+  .calc > p {
+    font-size: clamp(4rem, 100vw, 4.2rem);
+  }
+}
+.click-button {
+  background-color: var(--Green_400);
+  color: var(--Green_900);
+}
+.hidden {
+  display: none;
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Frontend Mentor | Tip calculator app</title>
+  </head>
+  <body>
+    <main>
+      <h1 class="heading">
+        spil <br />
+        tter
+      </h1>
+      <article class="tip-card-container">
+        <div class="left">
+          <div class="bill">
+            <span class="bill-span">Bill</span>
+            <div class="icon-input-container">
+              <input
+                type="number"
+                placeholder="0"
+                min="0"
+                id="bill"
+                class="bill-input button-font input-hover input-focus"
+              />
+              <img
+                src="images/icon-dollar.svg"
+                alt="dollar-sign"
+                class="dollar-image"
+              />
+            </div>
+          </div>
+          <div class="select-tip">
+            <span class="select-span">Select Tip %</span>
+            <div class="buttons-container">
+              <button
+                type="button "
+                class="button-font tip-button tip-button-hover"
+              >
+                5%
+              </button>
+              <button
+                type="button"
+                class="button-font tip-button tip-button-hover"
+              >
+                10%
+              </button>
+              <button
+                type="button"
+                class="button-font tip-button tip-button-hover"
+              >
+                15%
+              </button>
+              <button
+                type="button"
+                class="button-font tip-button tip-button-hover"
+              >
+                25%
+              </button>
+              <button
+                type="button"
+                class="button-font tip-button tip-button-hover"
+              >
+                50%
+              </button>
+              <input
+                type="number"
+                placeholder="Custom"
+                id="custom"
+                class="custom button-font input-hover input-focus"
+              />
+            </div>
+          </div>
+          <div class="people">
+            <div class="people-text">
+              <span class="people-span">Number of People</span>
+              <span class="people-span zero hidden">Can't be Zero</span>
+            </div>
+            <div class="icon-input-container">
+              <input
+                type="number"
+                placeholder="0"
+                min="0"
+                id="NumberOfPeople"
+                class="people-input button-font input-hover input-focus"
+              />
+              <img
+                src="images/icon-person.svg"
+                alt="person icon"
+                class="person-icon"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="right">
+          <div class="Calc-amount">
+            <div class="tip-calc calc">
+              <div>
+                <p>Tip Amount</p>
+                <span>/ person</span>
+              </div>
+              <p>$<span class="tip-amount-per-person">0.00</span></p>
+            </div>
+            <div class="total calc">
+              <div>
+                <p>Total</p>
+                <span>/ person</span>
+              </div>
+              <p>$<span class="total-per-person">0.00</span></p>
+            </div>
+          </div>
+          <button type="button" class="reset button-font Dark-Green-900">
+            Reset
+          </button>
+        </div>
+      </article>
+    </main>
+    <script src="source.js"></script>
+  </body>
+</html>
